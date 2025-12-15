@@ -1,0 +1,406 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DynaPuff:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000; 
+    color: #fff; 
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+p{
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 15px;
+    font-family: "Bricolage Grotesque", sans-serif;
+    line-height: 1.5;
+}
+
+
+header {
+
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 0;
+}
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+header nav .logo {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: "Bricolage Grotesque", sans-serif;
+    color: #ffffff;
+    padding: 20px;
+    margin-left: 250px;
+}
+
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end; 
+    padding: 20px;
+    margin-right: 100px;
+}
+
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+   font-family: "Bricolage Grotesque", sans-serif;
+    transition: all 0.3s ease;
+}
+
+header nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.sec-1 {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    background-image: url(../images/background.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 0%;
+}
+
+.sec-1 .content{
+    color: #e4a9a9;
+    display: flex;
+    flex-direction: column-reverse; 
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    width: 100%;
+    height: auto;
+    
+
+}
+
+.sec-1 .content h1{
+    font-size: 150px;
+    font-weight: bold;
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
+.sec-1 .content P{
+    color: #d8b2b2;
+    font-size: 100px;
+    font-weight: 500;
+   font-family: "Bricolage Grotesque", sans-serif;
+}
+.sec-2 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; 
+    text-align: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.sec-2 .content-1 {
+    background-color: #fde1e1;;
+    display: flex;
+    width: 60%;
+    align-items: stretch;
+    gap: 20px;
+}
+
+.sec-2 .content-1 .img {
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px 0 0 5px;
+}
+
+.sec-2 .content-1 .text {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    padding: 20px;
+}
+
+.sec-2 .content-1 .text h2 {
+    font-size: 28px;
+    color: #cc0066;
+    margin-bottom: 10px;
+}
+
+.sec-2 .content-1 .text .underline {
+    width: 100px;
+    height: 3px;
+    background-color: #cc0066;
+    margin: 10px 0 20px 20px; 
+}
+
+.sec-2 .content-1 .text p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.sec-2 .content-1 .text .price-action {
+    margin-top: 20px;
+    display: flex;          
+    align-items: center;
+    flex-direction: column;    
+    gap: 20px; 
+}
+.sec-2 .content-1 .text .price-action span{
+    font-size:40px ;
+    color:#e91e63;
+}
+
+.sec-2 .content-1 .text .price {
+   margin-bottom: 0;
+    font-size: 1.5em;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.sec-2 .content-1 .text .add-to-cart {
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 1em;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background-color 0.3s;
+}
+
+.sec-2 .content-1 .text .add-to-cart:hover {
+    background-color: #c2185b;
+}
+
+.sec-2 .content-2 {
+    width: 35%;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    text-align: center;
+    align-items: center;
+    padding: 40px 20px;
+    border-radius: 5px;
+}
+
+.sec-2 .content-2 h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.sec-2 .content-2 .highlight-text {
+    color: #ff69b4;
+    margin: 15px 0;
+}
+
+.sec-2 .content-2 .service-icons {
+    display: flex;
+    gap: 40px;
+    justify-content: center; 
+    margin-top: 20px;
+}
+
+.sec-2 .content-2 .service-icons i {
+    font-size: 2.5em;
+    color: #d09e9e;
+    transition: color 0.3s;
+}
+.sec-2 .content-2 .service-icons i:hover {
+    color: #ff69b4;
+}
+
+.sec-3{
+    padding: 40px 0;
+    
+    
+}
+.sec-3 .cards{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.sec-3 .card{
+    border-radius: 35px;
+    width: 25%;
+    height: auto;
+    margin: 0 15px;
+    text-align: center;
+    color: #fff;
+}
+.sec-3 .sup-card{
+    border-radius: 35px;
+    position: relative;
+    overflow: hidden;
+}
+.sup-card img{
+   
+    transition: all 0.5s ease;
+}
+
+.sec-3 .sup-card:hover .layer{
+    top: 0;
+    transition: all 0.5s ;
+}
+.sec-3 .sup-card:hover img{
+    transform: scale(1.2);
+    
+}
+
+.sec-3 .card .layer{
+    background-color: #00000081;
+    position: absolute;
+    top: 100%;
+    height: 100%;
+    border-radius: 35px;
+    padding: 20px;
+}
+
+.sec-3 .price{
+    margin: 20px;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.card button{
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.card button:hover {
+    background-color: #c2185b;
+}
+
+.fixed-background-section {
+    width: 100%;
+    height: 100vh; 
+    background-image: url(../images/lizzie-BqYoSL76lGo-unsplash\ 2.png);
+    background-size: cover;
+    background-attachment: fixed; 
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+}
+footer {
+    background-color: #222;
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-column {
+    flex: 1;
+    padding: 20px;
+}
+
+.footer-column h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #e91e63; 
+}
+.footer-social {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.footer-social a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.footer-social a i {
+    margin-right: 8px;
+    font-size: 22px;
+}
+
+.footer-social a:hover {
+    color: #e91e63; 
+}
+
+.footer-bottom {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+
+
+
